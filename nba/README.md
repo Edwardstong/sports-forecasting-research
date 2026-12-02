@@ -14,7 +14,7 @@ have never seen. Strategies are judged on their live return on money staked.
 ## Architecture
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph CAP["Cloud capture · runs 24/7"]
     OD["Odds feed<br/>~9 sportsbooks"] --> TAPE[("Append-only<br/>data tape")]
     INJ["Injury reports,<br/>projected lineups"] --> TAPE
