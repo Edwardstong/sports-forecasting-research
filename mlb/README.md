@@ -14,7 +14,7 @@ produced it.
 ## Architecture
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph CAP["Capture · cloud VM, 17 services"]
     ODDS["Odds: 8 sportsbooks<br/>every 15 min, 5 min near game time"] --> TAPE[("Append-only tapes<br/>stamped by our own clock")]
     PM["Prediction-market<br/>order books"] --> TAPE
