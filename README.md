@@ -24,7 +24,7 @@ loop, from raw data to a forecast to a decision to a settled result, and to meas
 ## The shared design
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph D["Data"]
     A["Live capture<br/>append-only, own clock"] --> B[("Point-in-time<br/>store")]
   end
@@ -37,7 +37,7 @@ flowchart LR
 ```
 
 ```mermaid
-flowchart LR
+flowchart TB
   Q["Question"] --> O["Work order<br/>scope + approval"] --> S["Pre-registered spec<br/>sealed by file hash"] --> R["Run once<br/>frozen code"] --> V["Independent review<br/>reproduces every number"] --> F["Findings register<br/>every result kept"]
 ```
 
